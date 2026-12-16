@@ -21,3 +21,19 @@ A lancer apres le scan all-ports, uniquement sur les ports ouverts.
 - `-sV` : detecte la version du service
 - `-sCV` : combine `-sC` et `-sV`
 - `-oN`/`-oX`/`-oA` : sauvegarde la sortie en texte, XML, ou les deux
+
+## Setup environnement
+
+### Generer /etc/hosts avec NetExec
+```bash
+nxc smb $IP --generate-hosts-file /etc/hosts
+```
+Ajoute automatiquement les entrees DC dans /etc/hosts a partir des infos SMB.
+- `--generate-hosts-file` : chemin du fichier hosts a completer (ajoute, n'ecrase pas)
+
+### Generer krb5.conf avec NetExec
+```bash
+nxc smb $IP --generate-krb5-file /etc/krb5.conf
+```
+Genere un krb5.conf fonctionnel pour l'authentification Kerberos sur le domaine.
+- `--generate-krb5-file` : chemin du fichier krb5.conf a ecrire

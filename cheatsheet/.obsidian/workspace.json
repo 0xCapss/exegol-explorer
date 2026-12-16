@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "categories/privesc-windows.md",
+                "file": "categories/post-exploitation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "privesc-windows"
+              "title": "post-exploitation"
             }
           }
         ]
@@ -190,15 +190,15 @@
   },
   "active": "28c12712582037ed",
   "lastOpenFiles": [
+    "categories/recon.md",
+    "ports/5985-winrm.md",
+    "ports/445-smb.md",
+    "ports/389-ldap.md",
+    "categories/privesc-windows.md",
     "categories/post-exploitation.md",
     "categories/privesc-windows.md.tmp.18337.057451878426",
     "categories/post-exploitation.md.tmp.18337.78575d99dc03",
     "categories/recon.md.tmp.18337.e5f0415af3be",
-    "categories/privesc-windows.md",
-    "README.md",
-    "ports/5985-winrm.md",
-    "ports/445-smb.md",
-    "ports/389-ldap.md",
-    "categories/recon.md"
+    "README.md"
   ]
 }
